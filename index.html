@@ -37,7 +37,7 @@
             background-position: center;
         }
 
-        /* 產品卡片 */
+        /* 產品卡片樣式 */
         .product-card {
             transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
             background: white;
@@ -73,7 +73,7 @@
         .product-card:hover .primary-image { opacity: 0; }
         .product-card:hover .secondary-image { opacity: 1; }
 
-        /* 分類按鈕 */
+        /* 分類按鈕樣式 */
         .category-pill {
             color: var(--primary-brown);
             background-color: white;
@@ -86,7 +86,7 @@
             color: white !important;
         }
 
-        /* 介紹區塊卡片 */
+        /* 品牌理念卡片樣式 */
         .story-card {
             background: white;
             padding: 2rem;
@@ -97,7 +97,7 @@
         }
         .story-card:hover { transform: translateY(-5px); }
 
-        /* 訂購步驟 */
+        /* 訂購步驟樣式 */
         .order-step {
             position: relative;
             padding: 2rem;
@@ -141,7 +141,7 @@
         </div>
     </nav>
 
-    <!-- 英雄區 -->
+    <!-- 英雄區 (Hero Section) -->
     <section id="home" class="hero-section h-[85vh] flex items-center justify-center text-white text-center px-6">
         <div class="max-w-3xl">
             <h2 class="text-sm uppercase tracking-[0.5em] mb-4 font-medium">Professional Formula · Simple Life</h2>
@@ -152,7 +152,7 @@
         </div>
     </section>
 
-    <!-- 品牌故事/理念區 -->
+    <!-- 品牌理念區 (Story Section) -->
     <section id="story" class="py-24 px-6 bg-[#F9F6F4]">
         <div class="max-w-6xl mx-auto">
             <div class="text-center mb-16">
@@ -194,7 +194,7 @@
         </div>
     </section>
 
-    <!-- 產品展示區 -->
+    <!-- 產品展示區 (Shop Section) -->
     <section id="shop" class="py-24 px-6 max-w-7xl mx-auto">
         <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
             <h2 class="text-3xl font-bold text-primary-brown">探索系列產品</h2>
@@ -207,11 +207,11 @@
         </div>
 
         <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 md:gap-10">
-            <!-- 產品 1 -->
+            <!-- 產品 1: 護甲油 -->
             <div class="product-card" data-category="hand">
                 <div class="image-container aspect-[4/5]">
-                    <img src="https://i.postimg.cc/vB0CWTFW/IMG_5063.jpg" class="primary-image">
-                    <img src="https://i.postimg.cc/C5TxXPBm/Gemini_Generated_Image_ip47bqip47bqip47.png" class="secondary-image">
+                    <img src="https://i.postimg.cc/vB0CWTFW/IMG_5063.jpg" class="primary-image" alt="護甲油主圖">
+                    <img src="https://i.postimg.cc/C5TxXPBm/Gemini_Generated_Image_ip47bqip47bqip47.png" class="secondary-image" alt="護甲油細節">
                 </div>
                 <div class="p-5 flex-grow flex flex-col">
                     <h3 class="font-bold text-sm">最新版草本護甲油</h3>
@@ -222,11 +222,11 @@
                     </div>
                 </div>
             </div>
-            <!-- 產品 2 -->
+            <!-- 產品 2: 橙花精華 -->
             <div class="product-card" data-category="face">
                 <div class="image-container aspect-[4/5]">
-                    <img src="https://i.postimg.cc/gj0NdH7w/IMG_1713.jpg" class="primary-image">
-                    <img src="https://i.postimg.cc/ryJBvZr8/Gemini_Generated_Image_704iiv704iiv704i.png" class="secondary-image">
+                    <img src="https://i.postimg.cc/gj0NdH7w/IMG_1713.jpg" class="primary-image" alt="橙花精華主圖">
+                    <img src="https://i.postimg.cc/ryJBvZr8/Gemini_Generated_Image_704iiv704iiv704i.png" class="secondary-image" alt="橙花精華細節">
                 </div>
                 <div class="p-5 flex-grow flex flex-col">
                     <h3 class="font-bold text-sm">橙花透亮修護精華</h3>
@@ -237,11 +237,11 @@
                     </div>
                 </div>
             </div>
-            <!-- 產品 3 -->
+            <!-- 產品 3: 金盞花膏 -->
             <div class="product-card" data-category="body">
                 <div class="image-container aspect-[4/5]">
-                    <img src="https://i.postimg.cc/4dPBrSWf/IMG_7637.jpg" class="primary-image">
-                    <img src="https://i.postimg.cc/2yGNG24k/Gemini_Generated_Image_ip47bqip47bqip47_3.png" class="secondary-image">
+                    <img src="https://i.postimg.cc/4dPBrSWf/IMG_7637.jpg" class="primary-image" alt="金盞花膏主圖">
+                    <img src="https://i.postimg.cc/2yGNG24k/Gemini_Generated_Image_ip47bqip47bqip47_3.png" class="secondary-image" alt="金盞花膏細節">
                 </div>
                 <div class="p-5 flex-grow flex flex-col">
                     <h3 class="font-bold text-sm">德洋金盞花修護膏</h3>
@@ -252,11 +252,11 @@
                     </div>
                 </div>
             </div>
-            <!-- 產品 4 -->
+            <!-- 產品 4: 眼霜 -->
             <div class="product-card" data-category="face">
                 <div class="image-container aspect-[4/5]">
-                    <img src="https://i.postimg.cc/fybBZfPm/E132E613_0095_4672_BC67_4144E257323E.png" class="primary-image">
-                    <img src="https://i.postimg.cc/65VkN91w/Gemini-Generated-Image-vwafrlvwafrlvwaf.png" class="secondary-image">
+                    <img src="https://i.postimg.cc/fybBZfPm/E132E613_0095_4672_BC67_4144E257323E.png" class="primary-image" alt="眼霜主圖">
+                    <img src="https://i.postimg.cc/65VkN91w/Gemini-Generated-Image-vwafrlvwafrlvwaf.png" class="secondary-image" alt="眼霜細節">
                 </div>
                 <div class="p-5 flex-grow flex flex-col">
                     <h3 class="font-bold text-sm">Q10緊緻修護眼霜</h3>
@@ -267,11 +267,11 @@
                     </div>
                 </div>
             </div>
-            <!-- 產品 5 -->
+            <!-- 產品 5: Body Butter -->
             <div class="product-card" data-category="body">
                 <div class="image-container aspect-[4/5]">
-                    <img src="https://i.postimg.cc/3Nb9wDMd/IMG_6640.jpg" class="primary-image">
-                    <img src="https://i.postimg.cc/G3FL9jTP/Gemini_Generated_Image_ip47bqip47bqip47_4.png" class="secondary-image">
+                    <img src="https://i.postimg.cc/3Nb9wDMd/IMG_6640.jpg" class="primary-image" alt="身體霜主圖">
+                    <img src="https://i.postimg.cc/G3FL9jTP/Gemini_Generated_Image_ip47bqip47bqip47_4.png" class="secondary-image" alt="身體霜細節">
                 </div>
                 <div class="p-5 flex-grow flex flex-col">
                     <h3 class="font-bold text-sm">Deep Repair Body Butter</h3>
@@ -282,11 +282,11 @@
                     </div>
                 </div>
             </div>
-            <!-- 產品 6 -->
+            <!-- 產品 6: 護手霜 -->
             <div class="product-card" data-category="hand">
                 <div class="image-container aspect-[4/5]">
-                    <img src="https://i.postimg.cc/t4HyR1Xq/21052DDD_F9B8_4481_8DC9_6AE5A0F526D2.jpg" class="primary-image">
-                    <img src="https://i.postimg.cc/6qJpgj20/Gemini_Generated_Image_ip47bqip47bqip47_2.png" class="secondary-image">
+                    <img src="https://i.postimg.cc/t4HyR1Xq/21052DDD_F9B8_4481_8DC9_6AE5A0F526D2.jpg" class="primary-image" alt="護手霜主圖">
+                    <img src="https://i.postimg.cc/6qJpgj20/Gemini_Generated_Image_ip47bqip47bqip47_2.png" class="secondary-image" alt="護手霜細節">
                 </div>
                 <div class="p-5 flex-grow flex flex-col">
                     <h3 class="font-bold text-sm">乳木果潤澤護手霜</h3>
@@ -300,7 +300,7 @@
         </div>
     </section>
 
-    <!-- 訂購與送貨流程 -->
+    <!-- 訂購與送貨流程區 (How to Order) -->
     <section id="how-to-order" class="py-24 px-6 bg-white">
         <div class="max-w-6xl mx-auto">
             <div class="text-center mb-16">
@@ -308,53 +308,49 @@
                 <h2 class="text-3xl font-bold">訂購與送貨流程</h2>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <!-- 步驟 1 -->
                 <div class="order-step">
                     <div class="step-number">1</div>
                     <h4 class="font-bold mb-3">私訊諮詢</h4>
                     <p class="text-sm text-gray-500 leading-relaxed">透過 Instagram DM 諮詢您的膚況，由芳療師為您推薦最適合的產品。</p>
                 </div>
-                <!-- 步驟 2 -->
                 <div class="order-step">
                     <div class="step-number">2</div>
                     <h4 class="font-bold mb-3">確認付款</h4>
-                    <p class="text-sm text-gray-500 leading-relaxed">確認訂單內容後，我們支援 PayMe、FPS (轉數快) 等多種便捷付款方式。</p>
+                    <p class="text-sm text-gray-500 leading-relaxed">確認訂單內容後，我們支援 PayMe、FPS (轉數快) 等多種付款方式。</p>
                 </div>
-                <!-- 步驟 3 -->
                 <div class="order-step">
                     <div class="step-number">3</div>
                     <h4 class="font-bold mb-3">手工包裝</h4>
-                    <p class="text-sm text-gray-500 leading-relaxed">每一份產品都由店主親自細心包裝，確保產品在運送過程中受到完美保護。</p>
+                    <p class="text-sm text-gray-500 leading-relaxed">每一份產品都由店主親自細心包裝，確保產品受到完美保護。</p>
                 </div>
-                <!-- 步驟 4 -->
                 <div class="order-step">
                     <div class="step-number">4</div>
                     <h4 class="font-bold mb-3">快速出貨</h4>
-                    <p class="text-sm text-gray-500 leading-relaxed">下單後儘速安排順豐速運 (SF Express) 到付寄送，讓您快速體驗療癒力量。</p>
+                    <p class="text-sm text-gray-500 leading-relaxed">下單後儘速安排順豐速運 (SF Express) 到付寄送。</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 頁尾 -->
+    <!-- 頁尾 (Footer) -->
     <footer class="py-16 text-center border-t border-gray-100 bg-[#FAF3F0]">
-        <img src="https://i.postimg.cc/FznGKJtJ/B682DF21_F8D4_438C_AAAC_5B79A19FB2EE.png" class="h-16 mx-auto mb-6 opacity-60">
+        <img src="https://i.postimg.cc/FznGKJtJ/B682DF21_F8D4_438C_AAAC_5B79A19FB2EE.png" alt="Chillcare Logo" class="h-16 mx-auto mb-6 opacity-60">
         <p class="text-[10px] text-gray-400">© 2024 Chillcare Skincare. All Rights Reserved.</p>
     </footer>
 
     <script>
-        // 產品分類過濾功能
+        // 產品分類過濾邏輯
         function filter(cat) {
             const cards = document.querySelectorAll('.product-card');
             const pills = document.querySelectorAll('.category-pill');
             
-            // 更新按鈕樣式
+            // 更新按鈕選取狀態
             pills.forEach(p => p.classList.remove('active'));
-            if (event) {
+            if (event && event.target) {
                 event.target.classList.add('active');
             }
 
-            // 顯示/隱藏對應分類的產品
+            // 執行過濾動畫
             cards.forEach(c => {
                 if(cat === 'all' || c.dataset.category === cat) {
                     c.style.display = 'flex';
